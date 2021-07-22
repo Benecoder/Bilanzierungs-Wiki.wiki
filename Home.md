@@ -1,1 +1,1 @@
-Welcome to the Bilanzierungs-Wiki wiki!
+[Hier gehts los.](https://github.com/Benecoder/Bilanzierungs-Wiki/wiki/CRF)
